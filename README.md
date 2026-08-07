@@ -1,3 +1,5 @@
+<img width="1220" height="587" alt="image" src="https://github.com/user-attachments/assets/2c020bec-95a9-4f73-b299-c7dee425b604" />
+
 # Sistem Pendukung Keputusan (SAW) - Laravel 10
 
 Proyek ini adalah aplikasi Sistem Pendukung Keputusan menggunakan metode **Simple Additive Weighting (SAW)** yang dibangun dengan Laravel 10, Livewire 3, dan Tailwind CSS.
